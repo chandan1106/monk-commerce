@@ -1,4 +1,4 @@
-# Coupon Management API - Monk Commerce 2025
+# Coupon Management API - Monk Commerce 
 
 ## Objective
 A high-performance, RESTful API built with Go Fiber and SQLite to manage and apply various discount coupons (Cart-wise, Product-wise, and BxGy) for an e-commerce platform. The system uses the **Strategy Design Pattern** to ensure new coupon types can be added seamlessly without modifying core evaluation logic.
